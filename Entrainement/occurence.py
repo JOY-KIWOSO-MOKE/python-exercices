@@ -1,4 +1,4 @@
-"
+"""
      for i  in range(len(nombres)):
           for j in range(i+ 1, len(nombres)):
                if nombres[i] == nombres[j]:
